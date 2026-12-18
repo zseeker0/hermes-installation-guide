@@ -12,22 +12,28 @@ After installing, run:
 hermes model
 ```
 
-Follow the interactive prompts to select a provider, authentication method, and model. Use your own account.
+On Windows, run the same command in PowerShell. Follow the interactive prompts to select a provider, authentication method, and model. Use your own account.
 
 ## OpenAI / ChatGPT
 
-The provider menu may offer different OpenAI authentication methods. Read the current prompts carefully:
+The current provider documentation lists **OpenAI Codex** as a ChatGPT OAuth sign-in option using Codex models. It also lists **OpenAI API (direct)** as a separate API-key provider.
 
-- A ChatGPT/Codex subscription sign-in is not the same thing as API-key billing.
-- Using an OpenAI API key generally requires an API account with its own billing and usage limits.
+- ChatGPT/Codex subscription sign-in and OpenAI API-key billing are different authentication and billing paths.
+- An OpenAI API key requires an API account and is billed according to that account's API usage.
 - Do not assume a ChatGPT subscription includes API credits.
-- Never paste an API key into a public repository, issue, screenshot, or chat.
+- Never paste an API key or OAuth token into a public repository, issue, screenshot, or chat.
 
-Choose only the authentication method actually offered by your installed Hermes version and your account. Follow the official provider page for current setup details.
+## Anthropic / Claude
+
+Current Hermes documentation describes Anthropic authentication options including Claude Max OAuth with extra usage credits and direct Anthropic API-key access.
+
+- The documented Claude OAuth path requires Claude Max plus purchased extra usage credits; Claude Pro alone is not eligible for that OAuth route.
+- Direct Anthropic API-key use is billed through the Anthropic API account.
+- Check the current official provider documentation before choosing a route, because supported plans and authentication behavior can change.
 
 ## Other providers
 
-The official provider list may include Anthropic Claude, OpenRouter, Google Gemini, DeepSeek, local model endpoints, and other compatible services. Availability and login options can change.
+The official provider list may include OpenRouter, Google Gemini, DeepSeek, local model endpoints, and other compatible services. Availability and login options can change.
 
 ## Verify
 
@@ -35,3 +41,7 @@ The official provider list may include Anthropic Claude, OpenRouter, Google Gemi
 2. Start a normal conversation.
 3. Ask a simple question and confirm a response.
 4. If authentication fails, check the provider's official account status, model availability, and Hermes documentation. Do not share tokens or full environment files when asking for help.
+
+## Related guide
+
+See [Hermes Gateway](gateway.md) for the separate messaging gateway setup. The gateway is not the same thing as connecting an AI model provider.
